@@ -1,0 +1,11 @@
+.claude/
+CLAUDE.md
+build/
+docs/
+build_cpp.bat
+project/build_web.bat
+
+.DS_Store
+thumbs.db
+
+node_modules/
