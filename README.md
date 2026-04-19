@@ -4,6 +4,10 @@ DAW上で動作するVST3プラグイン。MIDIキックドラムのタイミン
 
 ![alt text](image.png)
 
+## プラグインのダウンロード
+[HeadbangVRM v1.0.1 (Windows x64)](https://github.com/503bad/vrm_headbanger/releases/download/1.0.1/HeadbangVRM_1.0.1.vst3.zip)
+
+
 ## 動作要件
 
 - **OS**: Windows 10 以降（x64）
