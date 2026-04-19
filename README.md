@@ -2,6 +2,8 @@
 
 DAW上で動作するVST3プラグイン。MIDIキックドラムのタイミングに合わせて、VRMアバターがヘドバンします。
 
+![alt text](image.png)
+
 ## 動作要件
 
 - **OS**: Windows 10 以降（x64）
